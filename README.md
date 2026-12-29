@@ -4,8 +4,8 @@
 > Do not open PRs or edit files here — changes are overwritten on every sync.
 
 - Domain: `template_light_composer`
-- Version: `1.0.2`
-- Synced from commit: [`ccd9def`](https://github.com/WOOWTECH/Woow_ha_entities_template/commit/ccd9def3619a59b48e0ea8e36d772385a3d99cff)
+- Version: `1.0.3`
+- Synced from commit: [`40aec52`](https://github.com/WOOWTECH/Woow_ha_entities_template/commit/40aec52b2e9177fb77ac3ea3916a0e381e50b2ac)
 
 ## Install via HACS
 
